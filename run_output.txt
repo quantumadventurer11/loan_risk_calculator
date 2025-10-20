@@ -1,0 +1,12 @@
+Running pipeline...
+{
+  "samples_test": 360,
+  "fairness_gap_final_EOD": 0.1262,
+  "minority_threshold": 0.55,
+  "majority_threshold": 0.5,
+  "review_band": 0.03,
+  "outputs_csv": "decisions.csv",
+  "audit_log": "audit_log.jsonl"
+}
+Done.
+
